@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Free AI APIs by InfraRay- Step-by-Step Guides | Global AI Tools Directory By InfraRay</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="api.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container header-content">
+            <div class="logo">
+                <a href="index.html" style="text-decoration: none; color: inherit; display: flex; align-items: center; gap: 12px;">
+                    <div class="logo-icon">
+                        <i class="fas fa-robot"></i>
+                    </div>
+                    <div>
+                        <div class="logo-text">Global AI Tools By InfraRay</div>
+                        <div class="logo-subtext">500+ FREE AI TOOLS & APIs</div>
+                    </div>
+                </a>
+            </div>
+            
+            <!-- Mobile Search Toggle -->
+            <button class="search-toggle" id="searchToggle">
+                <i class="fas fa-search"></i>
+            </button>
+            
+            <div class="search-container" id="searchContainer">
+                <i class="fas fa-search search-icon"></i>
+                <input type="text" id="apiSearchInput" class="search-box" placeholder="Search 60+ Free AI APIs...">
+            </div>
+            
+            <button class="menu-toggle" id="menuToggle">
+                <i class="fas fa-bars"></i>
+            </button>
+            
+            <nav id="mainNav">
+                <ul>
+                    <li><a href="index.html" id="navHome"><i class="fas fa-home nav-icon"></i> Home</a></li>
+                    <li><a href="index.html#categories" id="navCategories"><i class="fas fa-th-large nav-icon"></i> AI Tools</a></li>
+                    <li><a href="api.html" id="navAPIs"><i class="fas fa-code nav-icon"></i> Free APIs</a></li>
+                    <li><a href="index.html#suggestions" id="navSuggest"><i class="fas fa-lightbulb nav-icon"></i> Suggestions</a></li>
+                    <li><a href="index.html#reviews" id="navReviews"><i class="fas fa-star nav-icon"></i> Reviews</a></li>
+                    <li><a href="api.html#faq" id="navFAQ"><i class="fas fa-question-circle nav-icon"></i> FAQ</a></li>
+                    <li><a href="index.html#submit" id="navSubmit"><i class="fas fa-plus nav-icon"></i> Submit</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- API Hero Section -->
+    <section class="api-hero">
+        <div class="container">
+            <h1><i class="fas fa-code"></i> 100% Free AI APIs for Developers</h1>
+            <p>Verified, legitimate, and completely free AI APIs. No credit card required, no hidden fees, no trials.</p>
+            
+            <div class="api-stats">
+                <div class="api-stat">
+                    <div class="api-stat-number" id="totalApiCount">60+</div>
+                    <div class="api-stat-label">Truly Free APIs</div>
+                </div>
+                <div class="api-stat">
+                    <div class="api-stat-number">10+ <i class="fas fa-globe" style="color: var(--primary);"></i></div>
+                    <div class="api-stat-label">Categories</div>
+                </div>
+                <div class="api-stat">
+                    <div class="api-stat-number">50+ <i class="fas fa-file-code" style="color: var(--secondary);"></i></div>
+                    <div class="api-stat-label">Code Examples</div>
+                </div>
+                <div class="api-stat">
+                    <div class="api-stat-number">100% <i class="fas fa-shield-alt" style="color: var(--accent);"></i></div>
+                    <div class="api-stat-label">No Credit Card</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Requirements Banner -->
+    <section class="api-requirements">
+        <div class="container">
+            <h3><i class="fas fa-check-circle"></i> What makes an API "100% Free"?</h3>
+            <p>We only list APIs that meet ALL these criteria:</p>
+            <ul>
+                <li><i class="fas fa-check"></i> No credit card required</li>
+                <li><i class="fas fa-check"></i> No trial period expiration</li>
+                <li><i class="fas fa-check"></i> Free tier with actual usage limits</li>
+                <li><i class="fas fa-check"></i> Legitimate & maintained by company</li>
+                <li><i class="fas fa-check"></i> No hidden fees or auto-upgrades</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- Quick Navigation -->
+    <section class="container">
+        <div class="api-categories" id="apiCategories">
+            <button class="api-category-btn active" data-category="all">All APIs</button>
+            <button class="api-category-btn" data-category="llm">LLM & Text</button>
+            <button class="api-category-btn" data-category="speech">Speech & Audio</button>
+            <button class="api-category-btn" data-category="vision">Vision & Image</button>
+            <button class="api-category-btn" data-category="code">Code & Dev</button>
+            <button class="api-category-btn" data-category="data">Data & Research</button>
+            <button class="api-category-btn" data-category="translation">Translation</button>
+        </div>
+    </section>
+
+    <!-- API Grid -->
+    <main class="container">
+        <div class="api-grid" id="apiGrid">
+            <!-- First 8 APIs will be loaded here by JavaScript -->
+            <!-- Loading indicator -->
+            <div class="loading" id="apiLoadingIndicator">
+                <div class="api-spinner"></div>
+                <p>Loading free AI APIs...</p>
+            </div>
+        </div>
+    </main>
+
+    <!-- Guides Section -->
+    <section class="container" id="guides">
+        <div class="api-faq">
+            <h2><i class="fas fa-book"></i> Getting Started Guides</h2>
+            
+            <div class="faq-grid">
+                <div class="faq-item">
+                    <h3><i class="fas fa-key"></i> How to Get API Keys</h3>
+                    <p>1. Sign up on the provider's website<br>
+                    2. Look for "API" or "Developers" section<br>
+                    3. Generate new API key<br>
+                    4. Copy and store securely (use environment variables)<br>
+                    5. Never commit API keys to public repositories</p>
+                </div>
+                
+                <div class="faq-item">
+                    <h3><i class="fas fa-shield-alt"></i> API Security Best Practices</h3>
+                    <p>• Use environment variables<br>
+                    • Implement rate limiting<br>
+                    • Add request timeouts<br>
+                    • Use HTTPS only<br>
+                    • Monitor usage regularly<br>
+                    • Rotate keys periodically</p>
+                </div>
+                
+                <div class="faq-item">
+                    <h3><i class="fas fa-tachometer-alt"></i> Managing Rate Limits</h3>
+                    <p>• Track your API calls<br>
+                    • Implement exponential backoff<br>
+                    • Cache responses when possible<br>
+                    • Queue requests during high usage<br>
+                    • Use webhooks for long-running tasks<br>
+                    • Monitor provider status pages</p>
+                </div>
+                
+                <div class="faq-item">
+                    <h3><i class="fas fa-code-branch"></i> Project Structure</h3>
+                    <p>• Create separate config file for API keys<br>
+                    • Use consistent error handling<br>
+                    • Implement logging<br>
+                    • Create wrapper classes/functions<br>
+                    • Write unit tests for API calls<br>
+                    • Document your implementation</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="container" id="faq">
+        <div class="api-faq">
+            <h2><i class="fas fa-question-circle"></i> Frequently Asked Questions</h2>
+            
+            <div class="faq-grid">
+                <div class="faq-item">
+                    <h3>What does "100% free" mean?</h3>
+                    <p>These APIs don't require credit cards, have no trial expirations, and offer permanent free tiers with actual usage limits (not just demos).</p>
+                </div>
+                
+                <div class="faq-item">
+                    <h3>Will these APIs stop being free?</h3>
+                    <p>While providers can change policies, these have established free tiers. We monitor changes and update this list regularly.</p>
+                </div>
+                
+                <div class="faq-item">
+                    <h3>What if I exceed free limits?</h3>
+                    <p>Most APIs will return rate limit errors. You'll need to wait or upgrade to paid plans for more capacity.</p>
+                </div>
+                
+                <div class="faq-item">
+                    <h3>Can I use these for commercial projects?</h3>
+                    <p>Yes, but check each provider's terms. Most allow commercial use within free tier limits.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Free AI APIs Directory</h3>
+                    <p>Verified 100% free AI APIs for developers, students, and hobbyists. Updated regularly with new additions.</p>
+                    <p>Need an API not listed here? <a href="mailto:suggest@infraray.ai">Contact us</a>.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>API Categories</h3>
+                    <ul class="footer-links">
+                        <li><a href="#" data-category="llm">Language Models</a></li>
+                        <li><a href="#" data-category="speech">Speech & Audio</a></li>
+                        <li><a href="#" data-category="vision">Computer Vision</a></li>
+                        <li><a href="#" data-category="code">Code Generation</a></li>
+                        <li><a href="#" data-category="translation">Translation</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Resources</h3>
+                    <ul class="footer-links">
+                        <li><a href="#guides">Getting Started Guide</a></li>
+                        <li><a href="#faq">FAQ</a></li>
+                        <li><a href="#">API Security Tips</a></li>
+                        <li><a href="#">Rate Limit Management</a></li>
+                        <li><a href="#">Submit an API</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Connect</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Back to AI Tools</a></li>
+                        <li><a href="#">API Updates</a></li>
+                        <li><a href="#">Community Forum</a></li>
+                        <li><a href="#">GitHub Examples</a></li>
+                        <li><a href="#">Contact Support</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2024 Global AI Tools Directory by InfraRay. All APIs are verified and updated regularly.</p>
+                <p>Information is provided "as is". Always check official documentation for the most current information.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="api.js"></script>
+</body>
+</html>
